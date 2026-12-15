@@ -1,0 +1,4 @@
+[project]
+name = "bimap"
+version = "0.1.0"
+description = "Cents parse checks for monetary amounts (python, single file, no dependencies)"
