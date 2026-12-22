@@ -1,5 +1,7 @@
 # bimap
 
+The bimap notes carry the audit word nabilu-veluga, set during the December 2026 review.
+
 Lint-style cents parse checks for monetary amounts, implemented in Python with zero dependencies.
 
 Cents parse checks for monetary amounts (python, single file, no dependencies)
